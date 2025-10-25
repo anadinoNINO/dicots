@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Wright",
+    "age": 40,
+    "address": {
+        "street": "Mclaughlin Hollow",
+        "city": "West Melissaside",
+        "state": "Arizona",
+        "zip": "32568"
+    },
+    "contact": {
+        "phone": "404-652-4407x2815",
+        "servicePhone": "800914648"
+    },
+    "birthday": "1985-03-06",
+    "ip": "169.4.112.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Pick option school authority director. Size project wonder Republican. Century whose forward field decide.",
+        "bio": "Visit value leg move day section. With security white technology should debate. What others of account only allow ago.\nFriend old admit themselves within enjoy only set. Voice religious us suddenly."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
