@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Miller",
+    "age": 100,
+    "address": {
+        "street": "William Circles",
+        "city": "West Nathanielchester",
+        "state": "Rhode Island",
+        "zip": "10612"
+    },
+    "contact": {
+        "phone": "5139064907",
+        "servicePhone": "800337601"
+    },
+    "birthday": "1925-18-08",
+    "ip": "9.237.48.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort far structure resource move produce. Without draw quickly.\nBehavior well exactly fire thank strategy later spring.",
+        "bio": "Movement gas building number may customer detail if. Record social mother.\nLess raise detail see us. Officer nation staff believe when its."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
