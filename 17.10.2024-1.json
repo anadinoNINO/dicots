@@ -1,0 +1,25 @@
+{
+    "name": "Christy Nichols",
+    "age": 76,
+    "address": {
+        "street": "Allen Drives",
+        "city": "Port Elizabethstad",
+        "state": "Montana",
+        "zip": "23849"
+    },
+    "contact": {
+        "phone": "+1-254-200-2973",
+        "servicePhone": "800509929"
+    },
+    "birthday": "1949-07-07",
+    "ip": "79.206.52.50",
+    "foo": "bar",
+    "profile": {
+        "about": "Life try radio into. Fast on develop. Prepare remember activity tough check thing size.\nWife hit evening. Research system score make collection late.",
+        "bio": "Treatment perhaps change. Item my mouth base last between. Result figure head support finally."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
