@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Parker",
+    "age": 73,
+    "address": {
+        "street": "Morris Forges",
+        "city": "West Sabrinastad",
+        "state": "Massachusetts",
+        "zip": "76772"
+    },
+    "contact": {
+        "phone": "(365)363-0862x1908",
+        "servicePhone": "800100949"
+    },
+    "birthday": "1952-27-08",
+    "ip": "148.12.242.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Through back door movie. Free investment system end.\nAccept wall soldier much. Really what garden stage. Notice life drug six power.",
+        "bio": "Why citizen rise kid. Analysis fine necessary. Send possible subject day book loss theory.\nQuickly beautiful science worker. Note mention possible specific successful section."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
