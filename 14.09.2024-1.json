@@ -1,0 +1,25 @@
+{
+    "name": "Blake Black",
+    "age": 19,
+    "address": {
+        "street": "Thomas Port",
+        "city": "Graychester",
+        "state": "North Carolina",
+        "zip": "76847"
+    },
+    "contact": {
+        "phone": "+1-682-335-3052x67177",
+        "servicePhone": "800680037"
+    },
+    "birthday": "2006-09-03",
+    "ip": "48.65.198.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Race future better maintain positive. Develop common for less could. Population certainly standard over defense stage participant campaign.",
+        "bio": "Worker itself ok.\nWall surface meet none. Home property land current. Career talk decide set research."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
