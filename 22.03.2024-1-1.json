@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Carter",
+    "age": 21,
+    "address": {
+        "street": "Audrey Lodge",
+        "city": "South Elizabethton",
+        "state": "Oregon",
+        "zip": "41095"
+    },
+    "contact": {
+        "phone": "(651)599-1029",
+        "servicePhone": "800027343"
+    },
+    "birthday": "2004-24-08",
+    "ip": "88.124.15.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Up local game line training purpose. Food along by Democrat present. Research speech million picture.",
+        "bio": "Research little far question use believe here. Themselves stage professor smile find. Thought common tonight they ok discussion his while."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
